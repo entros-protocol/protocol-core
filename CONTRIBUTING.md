@@ -6,9 +6,8 @@ Thank you for looking at Entros.
 
 ## Before you start
 
-Open an issue to describe what you want to change and wait for a reply. This applies to
-anything beyond a typo or a broken link. Entros is a protocol with on-chain state, so a
-change that looks small can alter the behaviour of a deployed program.
+Changes in this repository maintain the published Solana devnet program interfaces. Keep existing clients compatible.
+Discuss changes to a public interface before editing.
 
 ## Pull requests
 
@@ -61,19 +60,10 @@ A pull request that fails any of these will not be merged.
 - Program state lives in Program Derived Addresses, never raw keypair accounts.
 - Never commit a keypair, a `.env` file, a build artifact or `node_modules/`.
 
-## Privacy rules that bind every change
+## Verification data
 
-Entros proves personhood without collecting biometrics. Two rules protect that and they
-are not negotiable.
-
-**Raw motion and touch recordings never leave the device.** Neither does the derived
-behavioural fingerprint. If a change transmits, logs or stores a raw sensor stream, it
-will be rejected.
-
-**Captured audio is never persisted.** It is sent for transcription and discarded.
-
-If you are unsure whether a change crosses either line, ask in the issue before writing
-the code.
+Use fixtures for tests and examples. Keep credentials and user evidence out of reports and repository files.
+Review the maintained [browser verification notice](https://entros.io/privacy) for data handling details.
 
 ## Licence
 
